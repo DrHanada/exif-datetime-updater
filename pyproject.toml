@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exif-datetime-updater"
+version = "0.1.0"
+description = "JPEGファイル名からEXIF撮影日時を更新するPythonツール"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "piexif>=1.1.3,<2",
+    "Pillow>=10.0,<13",
+]
+
+[project.scripts]
+exif-datetime-updater = "exif_datetime_updater:main"
+
+[tool.setuptools]
+py-modules = ["exif_datetime_updater"]
